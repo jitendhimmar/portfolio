@@ -4,7 +4,7 @@ export const PROFILE = {
   avatar: 'https://github.com/jitendhimmar.png',
   location: 'Toronto, Ontario, Canada',
   degree: 'Masters in Applied Computing, University of Windsor',
-  email: 'jitendhimmar1312@gmail.com',
+  email: 'jitendhimmar@gmail.com',
   greeting: 'Nice to meet you. 🤝',
 
   typingPhrases: ["I'm a learner.", "I'm a programmer.", "I'm a Software Engineer."],
@@ -18,6 +18,6 @@ export const PROFILE = {
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jiten-dhimmar/', icon: 'linkedin' },
     { label: 'GitHub', href: 'https://github.com/jitendhimmar', icon: 'github' },
     { label: 'Instagram', href: 'https://www.instagram.com/Jiten_Dhimmar/', icon: 'instagram' },
-    { label: 'Email', href: 'mailto:jitendhimmar1312@gmail.com', icon: 'mail' },
+    { label: 'Email', href: 'mailto:jitendhimmar@gmail.com', icon: 'mail' },
   ],
 }
